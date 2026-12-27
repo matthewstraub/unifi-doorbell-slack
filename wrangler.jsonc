@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "doorbell-slack",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+
+  // Keeps the Worker's logs, which is where you look if a ring goes missing.
+  "observability": { "enabled": true },
+
+  // The two settings that aren't secret. The bot token and webhook secret are
+  // added separately with "npx wrangler secret put", so they never land in Git.
+  "vars": {
+    "SLACK_CHANNEL_ID": "C0123456789",
+    "MESSAGE": ":bell: Someone's at the door"
+  }
+}

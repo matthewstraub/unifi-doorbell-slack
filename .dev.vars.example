@@ -1,0 +1,4 @@
+# For trying the Worker on your own machine with "npm run dev".
+# Copy this file to .dev.vars (Git ignores that one) and fill in both values.
+SLACK_BOT_TOKEN="xoxb-your-token"
+WEBHOOK_SECRET="any-string-for-testing"
