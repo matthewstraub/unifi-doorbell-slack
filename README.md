@@ -2,6 +2,8 @@
 
 When someone rings a UniFi doorbell, their photo shows up in a Slack channel.
 
+![An illustration of a chat channel called front-door. The Front Door app has posted "Someone's at the door" with a doorbell photo of a delivery person holding a lunch bag, and a coworker named Dana has replied "That's my lunch, on my way."](assets/channel.png)
+
 It's one small Cloudflare Worker with no dependencies and no server to look after. UniFi Protect calls it when the doorbell rings, and it posts the snapshot to the channel you pick.
 
 ## Why it needs a Worker
@@ -71,9 +73,9 @@ Use `https`, and don't leave the secret off the end.
 ### 4. Test it
 
 1. **Test Alarm** in Protect sends a text post. It never includes a photo, so don't worry when one doesn't show up.
-2. To test the photo without anyone at the door, send your own:
+2. To test the photo without anyone at the door, send the sample visitor (or any JPEG of your own):
    ```bash
-   npm run ring -- https://doorbell-slack.<your-subdomain>.workers.dev/<WEBHOOK_SECRET> photo.jpg
+   npm run ring -- https://doorbell-slack.<your-subdomain>.workers.dev/<WEBHOOK_SECRET> samples/visitor.jpg
    ```
 3. Then go ring the doorbell.
 

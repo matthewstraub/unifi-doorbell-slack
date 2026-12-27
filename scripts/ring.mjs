@@ -2,7 +2,7 @@
 // the photo post without anyone at the door. (Protect's own Test Alarm button
 // never includes a photo.)
 //
-//   npm run ring -- https://doorbell-slack.<you>.workers.dev/<WEBHOOK_SECRET> photo.jpg
+//   npm run ring -- https://doorbell-slack.<you>.workers.dev/<WEBHOOK_SECRET> samples/visitor.jpg
 //
 // Leave the photo off to test the text post.
 import { readFile } from "node:fs/promises";
